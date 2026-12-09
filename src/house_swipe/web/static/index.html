@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f4f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="house-swipe">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/static/icon-192.png">
+<link rel="stylesheet" href="/static/app.css">
+<title>house-swipe</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo"></span>house-swipe</div>
+  <nav class="tabs" role="tablist">
+    <button class="tab on" data-tab="s1" role="tab">Przeglądaj<span class="count" id="c-s1"></span></button>
+    <button class="tab" data-tab="s2" role="tab">Wybrane<span class="count" id="c-s2"></span></button>
+    <button class="tab" data-tab="s3" role="tab">Finał<span class="count" id="c-s3"></span></button>
+  </nav>
+</header>
+<main id="view" class="view"></main>
+<div id="gallery" class="gallery" hidden></div>
+<div id="toast" class="toast" role="status"></div>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

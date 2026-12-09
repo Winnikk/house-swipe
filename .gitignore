@@ -1,0 +1,38 @@
+# secrets and personal config
+TASKS.md
+DECISIONS.md
+*.local.md
+.env
+.env.*
+!.env.example
+*.local.yaml
+config/profile.local.yaml
+
+# private data: database, photos, LLM batches, samples, logs
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

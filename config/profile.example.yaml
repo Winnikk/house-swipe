@@ -1,0 +1,46 @@
+property_types: [house]
+sources: [otodom, rynekpierwotny, gratka, morizon, nieruchomosci-online]
+market: all
+radius_km: 0
+city_only: false
+allowed_outside_city: []
+building_types: []
+require_garage: false
+
+price_pln:    {min: null, max: 1500000}
+area_m2:      {min: 100,  max: 150}
+rooms:        {min: 3,    max: 6}
+bedrooms:     {min: null, max: null}
+plot_m2:      {min: 300,  max: null}
+year_built:   {min: null, max: null}
+price_per_m2: {min: null, max: null}
+
+districts:
+  preferred: []
+  include: []
+  exclude: []
+
+keywords:
+  must: []
+  deal_breakers: [udział, "do rozbiórki", "prawo użytkowania"]
+
+blocked_advertisers: []
+
+taste: |
+  Placeholder. Describe in plain words what you like and what you don't:
+  style, light, garden, condition, how much renovation is acceptable.
+
+examples:
+  liked: []
+  disliked: []
+
+l1_slack: 0.1
+llm_gate: false
+swipers: [me, wife]
+max_pages: 10
+photos_per_listing: 6
+
+extractor:
+  command: [codex, exec, --skip-git-repo-check, --sandbox, read-only]
+  batch_size: 15
+  daily_limit: 150
